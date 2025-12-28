@@ -12,7 +12,7 @@ setInterval(async() => {
 
 <main>
   <div class="relative w-screen h-screen">
-  <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-fit pl-[1.8vw] pr-[2.3vw] pt-[0.48vw] pb-[0.02vw] bg-gray-950/40 bg-clock">
+  <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-fit pl-[1.8vw] pr-[2.3vw] pt-[0.48vw] pb-[0.02vw] bg-gray-950/65 bg-clock">
     <div>
       <div class="grid grid-flow-col grid-rows-2 gap-x-[0.4vw]">
         <div class="col-span-1 row-span-1 text-white text-[0.85vw]/none font-semibold flex items-center translate-y-[0.06vw] translate-x-[0.01vw] justify-center">
