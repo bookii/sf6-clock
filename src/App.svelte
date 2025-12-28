@@ -5,7 +5,7 @@ let month = $derived(date.getMonth() + 1);
 let day = $derived(date.getDate());
 let hours = $derived(date.getHours());
 let minutes = $derived(date.getMinutes());
-setInterval(async() => {
+setInterval(() => {
   date = new Date();
 }, 1000);
 </script>
